@@ -33,4 +33,4 @@ inference:
   host: "0.0.0.0"
   port: 8000
   model_url: "https://github.com/pri3ra41k/mlops-telco-churn/releases/download/model-v1/model.joblib"
-  model_sha256: ""
+  model_sha256: "042181118eea355b853178aa401eb8b5b08a319ee90ab00cfb15d474b9c63191"
